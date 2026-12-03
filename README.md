@@ -1,6 +1,6 @@
 
 
-> **Ver la presentación:** [rizinho10.github.io/Porfolio](https://rizinho10.github.io/Porfolio/) · **Descargar en PDF:** [Portfolio_Jose_David_Rizo.pdf](Portfolio_Jose_David_Rizo.pdf)
+> **Ver la web:** [rizinho10.github.io/Porfolio](https://rizinho10.github.io/Porfolio/) · **Descargar en PDF:** [Portfolio_Jose_David_Rizo.pdf](Portfolio_Jose_David_Rizo.pdf)
 
 # Portfolio profesional · Jose David Rizo Rodríguez
 
